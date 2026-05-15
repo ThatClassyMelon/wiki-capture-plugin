@@ -1,0 +1,23 @@
+{
+  "id": "wiki-capture",
+  "name": "Wiki Capture",
+  "description": "Auto-captures durable facts to memory/ and injects wiki context before replies",
+  "contracts": {
+    "hooks": ["before_prompt_build", "agent_end"]
+  },
+  "activation": {
+    "onStartup": false
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "autoRecall": { "type": "boolean" },
+      "autoCapture": { "type": "boolean" },
+      "captureThreshold": {
+        "type": "string",
+        "enum": ["all", "substantive", "minimal"]
+      }
+    }
+  }
+}

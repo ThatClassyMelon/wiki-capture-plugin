@@ -1,0 +1,13 @@
+{
+  "name": "wiki-capture",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Auto-capture and auto-recall for OpenClaw wiki vaults",
+  "openclaw": {
+    "extensions": ["./index.js"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    }
+  }
+}
